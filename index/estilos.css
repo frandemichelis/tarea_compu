@@ -1,0 +1,83 @@
+.contenedor{
+    width: 50%;
+    height: 600px;
+    background-color: aqua;
+    border-radius: 10%;
+    margin: auto; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.video{
+    width: 80%;
+    height: 60%;
+    background-color: palevioletred;
+}
+
+.contenedor-controles{
+    width: 90%;
+    height: 10%;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.btn{
+    width: 32px;
+    height: 32px;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+
+.contenedor-progreso{
+    width: 60%;
+    height: 40%;
+    border: 2px solid black;
+}
+
+.contenedor-volumen{
+    width: 15%;
+    height: 40%;
+    border: 2px solid black;
+}
+
+.play{
+    background-image: url(./Play.jpg);
+
+}
+.pause{
+    background-image: url(./Pause.jpg)
+
+}
+
+.next{
+    background-image: url(./Siguiente.jpg);
+}
+
+.back{
+    background-image: url(./Anterior.jpg);
+}
+
+.fullscreen{
+    background-image: url(./Full.png)
+}
+
+.btn:hover{
+    transform: scale(1.05)
+}
+
+.progreso{
+    width: 0%;
+    height: 100%;
+    background-color: palevioletred;
+}
+
+.volumen{ 
+    width: 0%;
+    height: 100%;
+    background-color: palevioletred;
+}
